@@ -8,6 +8,10 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class PublicReleaseTests(unittest.TestCase):
+    def test_git_attributes_preserve_exact_resource_bytes(self):
+        attributes = (ROOT/".gitattributes").read_text()
+        self.assertIn("* -text", attributes)
+
     def test_clean_parallel_build_declares_generated_source_outputs(self):
         make = (ROOT/"Makefile").read_text()
         self.assertIn("$(BUILD)/generated/.stamp $(GEN_CPP)", make)

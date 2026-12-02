@@ -1,0 +1,4 @@
+# Preserve exact bytes across Windows/Linux checkouts.
+# Upstream resources include intentional CRLF endings covered by source-lock.json.
+# Do not normalize those bytes when adding or checking out files.
+* -text
