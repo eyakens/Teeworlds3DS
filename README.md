@@ -16,6 +16,14 @@ Port author and maintainer: **eyakens**.
 See [release notes](docs/RELEASE_NOTES.md) and
 [installation/update instructions](docs/STANDALONE_CIA.md).
 
+## Screenshots
+  <img width="240"  alt="photo_2026-12-02_15-44-43" src="https://github.com/user-attachments/assets/25152367-fe0d-4a0d-bed8-db6241b3c905" />
+  <img width="240"  alt="photo_2026-12-02_15-44-49" src="https://github.com/user-attachments/assets/73f84b26-223b-42cf-bd8b-18cdbdfc6bbb" />
+  <img width="240"  alt="photo_2026-12-02_15-44-54" src="https://github.com/user-attachments/assets/c0bb81f4-dc1d-4625-aaff-b33c9350c14b" />    
+<p align="center">
+
+</p>
+
 ## Install
 
 **CIA:** install `teeworlds-3ds-1.0.0.cia` through FBI on an already configured
