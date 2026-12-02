@@ -1,0 +1,14 @@
+{
+  "makerom": {
+    "version": "0.18.4",
+    "url": "https://github.com/3DSGuy/Project_CTR/releases/download/makerom-v0.18.4/makerom-v0.18.4-win_x86_64.zip",
+    "archive_sha256": "d743507dc66d4c6f8efcce05ff8f5f47163a60e54e0e0c57fa12ec2f54acdf2f",
+    "binary_sha256": "db810fb9c3d41ecaefa8fcbd13140ecafe9b95e6303cd9244c12a2bca70fa938",
+    "note": "0.18.4 verifies correct CIA title-version packing; 0.19.0 was rejected by the decoded-version check."
+  },
+  "bannertool": {
+    "version": "1.2.3",
+    "url": "https://github.com/carstene1ns/3ds-bannertool/releases/download/1.2.3/bannertool-1.2.3-windows.zip",
+    "archive_sha256": "d0f277bd875e2ad411844378155d27afe124780fcccbd81d9a594e886e2dd3c4"
+  }
+}

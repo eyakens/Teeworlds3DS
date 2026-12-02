@@ -1,0 +1,7 @@
+ddnet-entities.png is an unmodified copy of data/editor/entities/DDNet.png
+from the official DDNet 20.2.1 win64 distribution (https://ddnet.org/downloads/).
+Source project: https://github.com/ddnet/ddnet/tree/20.2.1
+DDNet developers/artists; data license CC-BY-SA 3.0:
+https://creativecommons.org/licenses/by-sa/3.0/
+See LICENSE-DDNet.txt for the distribution's complete original notice.
+This experimental 3DS client is not an official DDNet release.

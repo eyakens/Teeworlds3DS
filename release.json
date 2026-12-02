@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "title_id": "000400000F7E5100",
+  "product_code": "CTR-P-TW3D",
+  "port_author": "eyakens",
+  "port_license": "MIT",
+  "upstream_version": "0.7.5",
+  "network_version": "0.7 802f1be60a05665f",
+  "ddnet_status": "experimental sixup/0.7 subset",
+  "ai_assisted": true
+}
