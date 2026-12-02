@@ -44,6 +44,8 @@ your own 3DS. Check that the resulting file is at `SD:/3ds/dspfirm.cdc`.
 If it is already there, keep it; do not remove it when testing a clean game
 installation. Without this file, the current NDSP audio backend cannot
 initialize. Embedded game resources do not remove this sound requirement.
+<img width="500" height="500" alt="qrcode_436415324_a511ae715899b1955d202d17f2f29629" src="https://github.com/user-attachments/assets/4de5912e-7da8-44aa-9b04-e4960b12da12" />
+
 
 ## Controls
 
