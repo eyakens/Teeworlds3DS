@@ -1,7 +1,6 @@
 # Teeworlds 3DS
 
 An unofficial native **Teeworlds 0.7.5** port for **Old and New Nintendo 3DS**.
-Port author and maintainer: **eyakens**.
 
 ## Release 1.0.0
 
@@ -124,7 +123,7 @@ private addresses and personal paths from any log excerpts.
 
 ## Credits and licenses
 
-**eyakens** authors and maintains this port.
+**eyakens** authors.
 Original Teeworlds: Magnus Auvinen and contributors.
 This is not an official Nintendo, Teeworlds or DDNet release.
 
@@ -134,5 +133,4 @@ their original licenses. See [THIRD_PARTY.md](THIRD_PARTY.md).
 829 original source/asset files remain protected by `upstream/source-lock.json`.
 
 Development, debugging, tests and English documentation used **AI assistance**.
-See [AI_DISCLOSURE.md](AI_DISCLOSURE.md). This does not replace the credit of
-eyakens or original contributors, and is not evidence of hardware verification.
+See [AI_DISCLOSURE.md](AI_DISCLOSURE.md).
