@@ -52,7 +52,8 @@ If it is already there, keep it; do not remove it when testing a clean game
 installation. Without this file, the current NDSP audio backend cannot
 initialize. Embedded game resources do not remove this sound requirement.
 
-<img width="500" height="500" alt="qrcode_436415324_a511ae715899b1955d202d17f2f29629" src="https://github.com/user-attachments/assets/4de5912e-7da8-44aa-9b04-e4960b12da12" />
+<img width="400" height="400" alt="qrcode" src="https://github.com/user-attachments/assets/7f33822f-ccef-4ef3-a526-a199c32ad2df" />
+
 
 
 ## Controls
